@@ -1,0 +1,208 @@
+group_name,embedding_model_used,reranker_used,reranker_model,llm_model_used,search_alpha,search_top_k,n,rouge1,bert_f1,tarih
+directllm-glm4.7-1,N/A (Direct LLM),False,,zai/glm-4.7,,,100,0.1611,0.7944,2026-02-08
+directllm-glm4.7-2,N/A (Direct LLM),False,,zai/glm-4.7,,,100,0.1602,0.7989,2026-02-08
+mytestwithglm4.7-1,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,19,100,0.7259,0.9491,2026-02-08
+mytestwithglm4.7-10,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6940,0.9433,2026-02-08
+mytestwithglm4.7-2,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,19,100,0.7124,0.9478,2026-02-08
+mytestwithglm4.7-3,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,19,100,0.6981,0.9477,2026-02-08
+mytestwithglm4.7-4,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6969,0.9410,2026-02-08
+mytestwithglm4.7-5,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.7040,0.9496,2026-02-08
+mytestwithglm4.7-6,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6803,0.9412,2026-02-08
+mytestwithglm4.7-7,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.7037,0.9445,2026-02-08
+mytestwithglm4.7-8,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6997,0.9441,2026-02-08
+mytestwithglm4.7-9,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6921,0.9428,2026-02-08
+mytestwithllama3.3-1,voyage/voyage-4-large,True,rerank-2.5,openrouter/meta-llama/llama-3.3-70b-instruct:free,0.5,20,100,0.6237,0.9335,2026-02-08
+mytestwithllama3.3-2,voyage/voyage-4-large,True,rerank-2.5,openrouter/meta-llama/llama-3.3-70b-instruct:free,0.5,20,100,0.6252,0.9322,2026-02-08
+mytestwithllama3.3-3,voyage/voyage-4-large,True,rerank-2.5,openrouter/meta-llama/llama-3.3-70b-instruct:free,0.5,20,99,0.6273,0.9357,2026-02-08
+mytestwithllama3.3-4,voyage/voyage-4-large,True,rerank-2.5,openrouter/meta-llama/llama-3.3-70b-instruct:free,0.5,20,99,0.6299,0.9343,2026-02-08
+mytestwithllama3.3-5,voyage/voyage-4-large,True,rerank-2.5,openrouter/meta-llama/llama-3.3-70b-instruct:free,0.5,20,100,0.6240,0.9322,2026-02-08
+directllm-glm4.7-10,N/A (Direct LLM),False,,zai/glm-4.7,,,100,0.1641,0.7974,2026-02-09
+directllm-glm4.7-3,N/A (Direct LLM),False,,zai/glm-4.7,,,100,0.1597,0.7949,2026-02-09
+directllm-glm4.7-4,N/A (Direct LLM),False,,zai/glm-4.7,,,100,0.1578,0.7935,2026-02-09
+directllm-glm4.7-5,N/A (Direct LLM),False,,zai/glm-4.7,,,100,0.1587,0.7824,2026-02-09
+directllm-glm4.7-6,N/A (Direct LLM),False,,zai/glm-4.7,,,100,0.1581,0.8052,2026-02-09
+directllm-glm4.7-7,N/A (Direct LLM),False,,zai/glm-4.7,,,100,0.1627,0.7993,2026-02-09
+directllm-glm4.7-8,N/A (Direct LLM),False,,zai/glm-4.7,,,100,0.1612,0.7972,2026-02-09
+directllm-glm4.7-9,N/A (Direct LLM),False,,zai/glm-4.7,,,100,0.1583,0.7903,2026-02-09
+directllm-gpt5.1-1,N/A (Direct LLM),False,,apiclaudegg/gpt-5.1,,,100,0.2412,0.8380,2026-02-09
+mytestwithgpt5.1-1,voyage/voyage-4-large,True,rerank-2.5,apiclaudegg/gpt-5.1,0.5,20,100,0.6389,0.9429,2026-02-09
+mytestwithgpt5.1-10,voyage/voyage-4-large,True,rerank-2.5,apiclaudegg/gpt-5.1,0.5,20,100,0.6382,0.9406,2026-02-09
+mytestwithgpt5.1-2,voyage/voyage-4-large,True,rerank-2.5,apiclaudegg/gpt-5.1,0.5,20,100,0.6239,0.9409,2026-02-09
+mytestwithgpt5.1-3,voyage/voyage-4-large,True,rerank-2.5,apiclaudegg/gpt-5.1,0.5,20,100,0.6362,0.9441,2026-02-09
+mytestwithgpt5.1-4,voyage/voyage-4-large,True,rerank-2.5,apiclaudegg/gpt-5.1,0.5,20,100,0.6356,0.9439,2026-02-09
+mytestwithgpt5.1-5,voyage/voyage-4-large,True,rerank-2.5,apiclaudegg/gpt-5.1,0.5,20,100,0.6428,0.9439,2026-02-09
+mytestwithgpt5.1-6,voyage/voyage-4-large,True,rerank-2.5,apiclaudegg/gpt-5.1,0.5,20,100,0.6303,0.9431,2026-02-09
+mytestwithgpt5.1-7,voyage/voyage-4-large,True,rerank-2.5,apiclaudegg/gpt-5.1,0.5,20,100,0.6304,0.9407,2026-02-09
+mytestwithgpt5.1-8,voyage/voyage-4-large,True,rerank-2.5,apiclaudegg/gpt-5.1,0.5,20,100,0.6351,0.9427,2026-02-09
+mytestwithgpt5.1-9,voyage/voyage-4-large,True,rerank-2.5,apiclaudegg/gpt-5.1,0.5,20,100,0.6330,0.9410,2026-02-09
+mytestwithllama3.3-10,voyage/voyage-4-large,True,rerank-2.5,openrouter/meta-llama/llama-3.3-70b-instruct:free,0.5,20,100,0.6261,0.9336,2026-02-09
+mytestwithllama3.3-6,voyage/voyage-4-large,True,rerank-2.5,openrouter/meta-llama/llama-3.3-70b-instruct:free,0.5,20,100,0.6254,0.9318,2026-02-09
+mytestwithllama3.3-7,voyage/voyage-4-large,True,rerank-2.5,openrouter/meta-llama/llama-3.3-70b-instruct:free,0.5,20,100,0.6261,0.9334,2026-02-09
+mytestwithllama3.3-8,voyage/voyage-4-large,True,rerank-2.5,openrouter/meta-llama/llama-3.3-70b-instruct:free,0.5,20,100,0.6231,0.9331,2026-02-09
+mytestwithllama3.3-9,voyage/voyage-4-large,True,rerank-2.5,openrouter/meta-llama/llama-3.3-70b-instruct:free,0.5,20,99,0.6259,0.9340,2026-02-09
+batch_2026-02-10T14-18-58,N/A (Direct LLM),False,,apiclaudegg/gpt-5.1,,,100,0.2414,0.8449,2026-02-10
+batch_2026-02-10T14-59-11,N/A (Direct LLM),False,,apiclaudegg/gpt-5.1,,,100,0.2431,0.8443,2026-02-10
+batch_2026-02-10T15-14-06,N/A (Direct LLM),False,,apiclaudegg/gpt-5.1,,,100,0.2423,0.8436,2026-02-10
+batch_2026-02-10T15-57-33,N/A (Direct LLM),False,,apiclaudegg/gpt-5.1,,,100,0.2460,0.8450,2026-02-10
+batch_2026-02-10T16-08-39,N/A (Direct LLM),False,,apiclaudegg/gpt-5.1,,,100,0.2444,0.8466,2026-02-10
+batch_2026-02-10T16-19-40,N/A (Direct LLM),False,,apiclaudegg/gpt-5.1,,,100,0.2400,0.8428,2026-02-10
+batch_2026-02-10T17-14-42,N/A (Direct LLM),False,,apiclaudegg/gpt-5.1,,,100,0.2443,0.8378,2026-02-10
+directllm-gpt5.1-10,N/A (Direct LLM),False,,apiclaudegg/gpt-5.1,,,100,0.2439,0.8338,2026-02-10
+directllm-gpt5.1-9,N/A (Direct LLM),False,,apiclaudegg/gpt-5.1,,,100,0.2417,0.8446,2026-02-10
+batch_2026-02-13T11-19-14,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.7,20,100,0.6951,0.9427,2026-02-13
+batch_2026-02-13T11-22-47,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.7,20,100,0.7002,0.9472,2026-02-13
+batch_2026-02-13T11-25-39,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.7,20,100,0.6947,0.9406,2026-02-13
+batch_2026-02-13T11-29-34,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.7,20,100,0.6989,0.9455,2026-02-13
+batch_2026-02-13T11-32-57,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.7,20,100,0.6854,0.9401,2026-02-13
+batch_2026-02-13T11-36-34,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.7,20,100,0.6996,0.9453,2026-02-13
+batch_2026-02-13T11-39-57,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.7,20,100,0.6905,0.9395,2026-02-13
+batch_2026-02-13T11-43-31,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.7,20,100,0.6809,0.9305,2026-02-13
+batch_2026-02-13T11-55-54,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.7,20,100,0.6943,0.9396,2026-02-13
+batch_2026-02-13T11-59-40,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.7,20,100,0.6931,0.9450,2026-02-13
+batch_2026-02-13T12-17-19,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.4,20,100,0.6997,0.9456,2026-02-13
+batch_2026-02-13T12-29-20,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.4,20,100,0.7043,0.9461,2026-02-13
+batch_2026-02-13T12-47-50,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.4,20,100,0.6967,0.9425,2026-02-13
+batch_2026-02-13T12-54-55,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.4,20,100,0.7020,0.9428,2026-02-13
+batch_2026-02-13T13-12-22,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.4,20,100,0.6988,0.9477,2026-02-13
+batch_2026-02-13T14-28-18,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.4,20,100,0.7012,0.9442,2026-02-13
+batch_2026-02-13T14-31-10,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.4,20,100,0.7014,0.9428,2026-02-13
+batch_2026-02-13T14-35-52,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.4,20,100,0.6889,0.9437,2026-02-13
+batch_2026-02-13T14-52-15,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.4,20,100,0.7070,0.9489,2026-02-13
+batch_2026-02-13T15-12-15,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.4,20,100,0.7098,0.9482,2026-02-13
+batch_2026-02-13T15-18-38,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.6,20,100,0.6836,0.9415,2026-02-13
+batch_2026-02-13T15-31-25,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.6,20,100,0.6947,0.9488,2026-02-13
+batch_2026-02-13T15-43-06,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.6,20,100,0.6911,0.9473,2026-02-13
+batch_2026-02-13T19-00-14,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.6,20,100,0.6903,0.9430,2026-02-13
+batch_2026-02-13T19-04-26,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.6,20,100,0.6934,0.9438,2026-02-13
+batch_2026-02-13T19-12-32,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.6,20,100,0.6852,0.9453,2026-02-13
+batch_2026-02-13T19-15-29,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.6,20,100,0.6967,0.9427,2026-02-13
+batch_2026-02-13T19-38-51,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.6,20,100,0.6954,0.9416,2026-02-13
+batch_2026-02-13T19-46-40,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.6,20,100,0.6986,0.9475,2026-02-13
+batch_2026-02-13T20-01-12,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.6,20,100,0.6937,0.9437,2026-02-13
+batch_2026-02-13T20-21-31,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6933,0.9422,2026-02-13
+batch_2026-02-13T20-28-10,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.7016,0.9479,2026-02-13
+batch_2026-02-13T20-42-33,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6884,0.9394,2026-02-13
+batch_2026-02-13T20-55-17,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6856,0.9427,2026-02-13
+batch_2026-02-13T21-01-51,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.7035,0.9479,2026-02-13
+batch_2026-02-13T21-13-25,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6922,0.9456,2026-02-13
+batch_2026-02-13T21-40-02,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6870,0.9377,2026-02-13
+batch_2026-02-13T21-52-37,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6861,0.9407,2026-02-13
+batch_2026-02-13T21-59-17,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6989,0.9438,2026-02-13
+batch_2026-02-13T22-16-47,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6949,0.9371,2026-02-13
+batch_2026-02-13T22-26-02,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.3,20,100,0.7074,0.9485,2026-02-13
+batch_2026-02-13T22-31-29,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.3,20,100,0.7005,0.9481,2026-02-13
+batch_2026-02-13T22-46-41,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.3,20,100,0.6958,0.9430,2026-02-13
+batch_2026-02-13T23-05-00,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.3,20,100,0.6891,0.9454,2026-02-13
+batch_2026-02-13T23-32-59,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.3,20,100,0.6921,0.9430,2026-02-13
+batch_2026-02-15T09-16-52,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.3,20,100,0.6942,0.9440,2026-02-15
+batch_2026-02-15T09-34-07,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.3,20,100,0.7097,0.9488,2026-02-15
+batch_2026-02-15T09-42-34,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.3,20,100,0.7077,0.9432,2026-02-15
+batch_2026-02-15T09-49-06,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.3,20,100,0.6867,0.9411,2026-02-15
+batch_2026-02-15T10-03-05,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.3,20,100,0.7025,0.9427,2026-02-15
+batch_2026-02-15T10-14-44,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.2,20,100,0.7020,0.9426,2026-02-15
+batch_2026-02-15T10-18-01,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.2,20,100,0.6932,0.9420,2026-02-15
+batch_2026-02-15T10-20-52,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.2,20,100,0.7041,0.9442,2026-02-15
+batch_2026-02-15T10-27-29,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.2,20,100,0.7031,0.9466,2026-02-15
+batch_2026-02-15T10-40-10,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.2,20,100,0.7012,0.9433,2026-02-15
+batch_2026-02-15T10-57-56,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.2,20,100,0.7108,0.9483,2026-02-15
+batch_2026-02-15T11-04-14,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.2,20,100,0.7018,0.9396,2026-02-15
+batch_2026-02-15T11-07-22,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.2,20,100,0.7036,0.9425,2026-02-15
+batch_2026-02-15T11-17-03,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.2,20,100,0.7029,0.9435,2026-02-15
+batch_2026-02-15T11-20-39,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.2,20,100,0.7013,0.9457,2026-02-15
+batch_2026-02-15T11-29-11,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.0,5,100,0.6723,0.9116,2026-02-15
+batch_2026-02-15T11-37-07,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.0,5,100,0.6717,0.9143,2026-02-15
+batch_2026-02-15T11-41-24,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.0,5,100,0.6662,0.9054,2026-02-15
+batch_2026-02-15T12-01-02,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.1,5,100,0.6890,0.9245,2026-02-15
+batch_2026-02-15T12-05-10,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.1,5,100,0.6987,0.9394,2026-02-15
+batch_2026-02-15T12-09-07,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.1,5,100,0.7035,0.9352,2026-02-15
+batch_2026-02-15T12-15-21,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.2,5,100,0.7041,0.9395,2026-02-15
+batch_2026-02-15T12-19-31,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.2,5,100,0.6935,0.9341,2026-02-15
+batch_2026-02-15T12-23-29,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.2,5,100,0.6998,0.9356,2026-02-15
+batch_2026-02-15T12-38-48,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.1,20,100,0.7030,0.9417,2026-02-15
+batch_2026-02-15T12-47-14,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.1,20,100,0.7109,0.9433,2026-02-15
+batch_2026-02-15T12-53-50,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.1,20,100,0.7053,0.9441,2026-02-15
+batch_2026-02-15T12-59-56,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.1,20,100,0.7048,0.9458,2026-02-15
+batch_2026-02-15T14-32-06,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.5,5,100,0.6979,0.9370,2026-02-15
+batch_2026-02-15T14-40-52,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.6,5,100,0.7059,0.9432,2026-02-15
+batch_2026-02-15T14-45-52,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.7,5,100,0.7142,0.9427,2026-02-15
+batch_2026-02-15T14-53-45,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.8,5,100,0.7062,0.9466,2026-02-15
+batch_2026-02-15T14-59-49,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.9,5,100,0.7017,0.9422,2026-02-15
+batch_2026-02-15T15-10-18,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,1.0,5,100,0.6983,0.9412,2026-02-15
+batch_2026-02-15T15-29-30,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.4,5,100,0.6945,0.9400,2026-02-15
+batch_2026-02-15T15-38-39,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.3,5,100,0.7104,0.9455,2026-02-15
+batch_2026-02-15T15-48-06,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.2,5,100,0.7037,0.9407,2026-02-15
+batch_2026-02-15T15-57-25,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.1,5,100,0.7040,0.9340,2026-02-15
+batch_2026-02-15T16-08-15,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.0,5,100,0.6638,0.9154,2026-02-15
+batch_2026-02-15T16-22-05,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.0,5,100,0.6644,0.9155,2026-02-15
+batch_2026-02-15T16-28-25,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.0,5,100,0.6721,0.9144,2026-02-15
+batch_2026-02-15T16-38-13,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.1,5,100,0.6871,0.9297,2026-02-15
+batch_2026-02-15T16-42-07,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.1,5,100,0.6877,0.9314,2026-02-15
+batch_2026-02-15T16-58-24,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.2,5,100,0.6999,0.9365,2026-02-15
+batch_2026-02-15T17-02-04,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.2,5,100,0.7011,0.9289,2026-02-15
+batch_2026-02-15T17-13-48,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.3,5,100,0.7242,0.9497,2026-02-15
+batch_2026-02-15T17-19-51,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.3,5,100,0.7319,0.9487,2026-02-15
+batch_2026-02-15T17-34-46,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.4,5,100,0.6886,0.9419,2026-02-15
+batch_2026-02-15T17-39-15,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.4,5,100,0.6976,0.9413,2026-02-15
+batch_2026-02-15T18-02-01,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.5,5,100,0.7188,0.9497,2026-02-15
+batch_2026-02-15T18-05-23,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.5,5,100,0.7100,0.9447,2026-02-15
+batch_2026-02-15T18-53-27,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.6,5,100,0.7016,0.9410,2026-02-15
+batch_2026-02-15T18-57-34,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.6,5,100,0.7057,0.9429,2026-02-15
+batch_2026-02-15T19-48-40,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.7,5,100,0.7173,0.9480,2026-02-15
+batch_2026-02-15T19-53-43,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.7,5,100,0.7123,0.9472,2026-02-15
+batch_2026-02-15T20-07-09,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.8,5,100,0.7177,0.9490,2026-02-15
+batch_2026-02-15T20-10-34,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.8,5,100,0.7064,0.9434,2026-02-15
+batch_2026-02-15T20-32-31,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.9,5,100,0.6937,0.9393,2026-02-15
+batch_2026-02-15T20-37-58,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.9,5,100,0.7025,0.9429,2026-02-15
+batch_2026-02-15T20-45-57,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,1.0,5,100,0.7023,0.9436,2026-02-15
+batch_2026-02-15T20-56-10,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,1.0,5,100,0.6963,0.9432,2026-02-15
+batch_2026-02-15T22-02-39,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.3,5,100,0.7085,0.9429,2026-02-15
+batch_2026-02-15T22-14-05,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.5,5,100,0.7147,0.9436,2026-02-15
+batch_2026-02-15T22-27-21,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.3,5,100,0.7121,0.9459,2026-02-15
+batch_2026-02-15T22-44-51,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.6,5,100,0.7086,0.9420,2026-02-15
+batch_2026-02-15T23-09-09,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.4,5,100,0.7131,0.9458,2026-02-15
+batch_2026-02-15T23-25-25,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.4,5,100,0.7000,0.9406,2026-02-15
+batch_2026-02-15T23-38-29,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.3,5,100,0.7122,0.9494,2026-02-15
+batch_2026-02-15T23-49-33,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.3,5,100,0.6992,0.9451,2026-02-15
+batch_2026-02-16T06-30-45,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.0,5,100,0.6803,0.9144,2026-02-16
+batch_2026-02-16T06-36-20,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.0,5,100,0.6646,0.9126,2026-02-16
+batch_2026-02-16T06-48-54,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.1,5,100,0.7025,0.9311,2026-02-16
+batch_2026-02-16T06-53-34,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.1,5,100,0.6839,0.9347,2026-02-16
+batch_2026-02-16T07-02-53,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.6,5,100,0.7139,0.9412,2026-02-16
+batch_2026-02-16T07-07-01,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.6,5,100,0.7081,0.9413,2026-02-16
+batch_2026-02-16T07-14-37,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.5,5,100,0.7045,0.9443,2026-02-16
+batch_2026-02-16T07-22-09,voyage/voyage-4-large,False,rerank-2.5,zai/glm-4.7,0.5,5,100,0.7015,0.9443,2026-02-16
+batch_2026-02-16T08-24-22,N/A (Direct LLM),False,,zai/glm-4.7,,,100,0.1602,0.7993,2026-02-16
+batch_2026-02-16T08-47-59,N/A (Direct LLM),False,,zai/glm-4.7,,,98,0.1630,0.8076,2026-02-16
+batch_2026-02-16T14-46-46,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6937,0.9410,2026-02-16
+batch_2026-02-16T15-24-31,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6971,0.9415,2026-02-16
+batch_2026-02-16T15-37-53,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6985,0.9454,2026-02-16
+batch_2026-02-16T15-42-20,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.7046,0.9489,2026-02-16
+batch_2026-02-16T15-47-50,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6945,0.9468,2026-02-16
+batch_2026-02-16T16-50-51,voyage/voyage-4-large,True,rerank-2.5,zai/glm-4.7,0.5,20,100,0.6961,0.9429,2026-02-16
+batch_2026-02-16T17-37-21,jina/jina-embeddings-v3,False,rerank-2.5,zai/glm-4.7,0.5,5,99,0.6130,0.8679,2026-02-16
+batch_2026-02-16T17-43-47,jina/jina-embeddings-v3,False,rerank-2.5,zai/glm-4.7,0.5,5,100,0.6210,0.8680,2026-02-16
+batch_2026-02-16T18-43-25,jina/jina-embeddings-v3,False,rerank-2.5,zai/glm-4.7,0.5,5,100,0.6098,0.8886,2026-02-16
+batch_2026-02-16T19-11-58,jina/jina-embeddings-v3,False,rerank-2.5,zai/glm-4.7,0.5,5,100,0.6273,0.8729,2026-02-16
+batch_2026-02-16T19-19-15,jina/jina-embeddings-v3,False,rerank-2.5,zai/glm-4.7,0.5,5,100,0.6133,0.8716,2026-02-16
+batch_2026-02-16T19-34-38,jina/jina-embeddings-v3,False,rerank-2.5,zai/glm-4.7,0.5,5,99,0.6345,0.8884,2026-02-16
+batch_2026-02-16T19-59-44,jina/jina-embeddings-v3,False,rerank-2.5,zai/glm-4.7,0.5,5,99,0.6191,0.8628,2026-02-16
+batch_2026-02-16T20-05-16,jina/jina-embeddings-v3,False,rerank-2.5,zai/glm-4.7,0.5,5,92,0.6063,0.8604,2026-02-16
+batch_2026-02-16T20-31-05,jina/jina-embeddings-v3,True,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,20,94,0.6461,0.8903,2026-02-16
+batch_2026-02-16T20-46-25,jina/jina-embeddings-v3,True,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,20,99,0.6248,0.8717,2026-02-16
+batch_2026-02-16T21-02-55,jina/jina-embeddings-v3,True,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,20,100,0.6097,0.8650,2026-02-16
+batch_2026-02-16T21-11-20,jina/jina-embeddings-v3,True,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,20,99,0.6198,0.8714,2026-02-16
+batch_2026-02-16T21-19-36,jina/jina-embeddings-v3,True,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,20,99,0.6316,0.8759,2026-02-16
+batch_2026-02-16T22-17-10,openai/text-embedding-3-small,False,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,4,100,0.7033,0.8971,2026-02-16
+batch_2026-02-16T22-27-34,openai/text-embedding-3-small,False,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,4,100,0.7107,0.9028,2026-02-16
+batch_2026-02-16T22-47-01,openai/text-embedding-3-small,False,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,4,100,0.7023,0.9006,2026-02-16
+batch_2026-02-16T23-03-09,openai/text-embedding-3-small,False,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,4,100,0.6915,0.8971,2026-02-16
+batch_2026-02-17T10-42-10,openai/text-embedding-3-small,False,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,5,97,0.6962,0.8982,2026-02-17
+batch_2026-02-17T11-57-45,openai/text-embedding-3-small,False,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,5,100,0.6844,0.8945,2026-02-17
+batch_2026-02-17T13-05-16,openai/text-embedding-3-small,False,jina-reranker-v2-base-multilingual,zai/glm-4.7,0.5,5,100,0.6934,0.8989,2026-02-17
+batch_2026-02-17T15-16-18,openai/text-embedding-3-small,True,zerank-2,zai/glm-4.7,0.5,20,100,0.7052,0.9052,2026-02-17
+batch_2026-02-17T15-25-43,openai/text-embedding-3-small,True,zerank-2,zai/glm-4.7,0.5,20,100,0.6882,0.9000,2026-02-17
+batch_2026-02-17T15-34-31,openai/text-embedding-3-small,True,zerank-2,zai/glm-4.7,0.5,20,100,0.7022,0.9062,2026-02-17
+batch_2026-02-17T15-50-24,openai/text-embedding-3-small,True,zerank-2,zai/glm-4.7,0.5,20,100,0.7048,0.9043,2026-02-17
+batch_2026-02-17T15-57-03,openai/text-embedding-3-small,True,zerank-2,zai/glm-4.7,0.5,20,100,0.7080,0.9103,2026-02-17
+batch_2026-02-17T16-05-35,openai/text-embedding-3-small,True,zerank-2,zai/glm-4.7,0.5,20,100,0.6987,0.9081,2026-02-17
+batch_2026-02-17T17-08-22,openai/text-embedding-3-small,True,zerank-2,zai/glm-4.7,0.5,20,100,0.6838,0.9018,2026-02-17
